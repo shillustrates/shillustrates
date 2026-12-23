@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="shillustrates - képalkotó szolgáltatás">
+    <meta name="author" content="Rádi Eszter">
+    <link href="img/radi_shira_logo.webp" rel="icon" type="image/x-icon">
+    <link href="style.css" rel="stylesheet" type="text/css">
+    <title>shillustrates</title>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#home">home</a></li>
+                <li><a href="#about">about</a></li>
+                <li><a href="#home" style="font-size: 22px; font-family: BlurLight;"><b>shillustrates</b></a></li>
+                <li><a href="#portfolio">portfolio</a></li>
+                <li><a href="#contact">contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <a href="#home"></a>
+        <img src="img/radi_shira_logo.webp" class="logo" alt="shillustrates logo" width="130" height="130">
+        <h1>shillustrates</h1>
+    </section>
+
+    <section class="kep-es-szoveg" id="about">
+        <a href="#about"></a>
+        <img src="img/IMG_20250624_191645_992.webp" class="selfie" alt="Rádi Eszter">
+        <div class="szoveg-doboz">
+            <h2>// hello</h2>
+            <p>
+                My name is Shira, I’m a graphic designer
+                and digital illustrator based in Hungary.
+                My main focus in my art is to create
+                things my younger self could only
+                dream of making with her own hands.
+                I am a very nerdy person, I love movies
+                and films, video-games, and art history.
+            </p>
+        </div>
+    </section>
+
+    <section class="gallery" id="portfolio">
+        <a href="#portfolio"></a>
+        <marquee>
+            <ul>
+                <li>PORTFOLIO</li>
+                <li>PORTFOLIO</li>
+                <li>PORTFOLIO</li>
+                <li>PORTFOLIO</li>
+                <li>PORTFOLIO</li>
+                <li>PORTFOLIO</li>
+                <li>PORTFOLIO</li>
+                <li>PORTFOLIO</li>
+                <li>PORTFOLIO</li>
+                <li>PORTFOLIO</li>
+                <li>PORTFOLIO</li>
+                <li>PORTFOLIO</li>
+                <li>PORTFOLIO</li>
+                <li>PORTFOLIO</li>
+                <li>PORTFOLIO</li>
+                <li>PORTFOLIO</li>
+                <li>PORTFOLIO</li>
+                <li>PORTFOLIO</li>
+                <li>PORTFOLIO</li>
+                <li>PORTFOLIO</li>
+                <li>PORTFOLIO</li>
+                <li>PORTFOLIO</li>
+                <li>PORTFOLIO</li>
+                <li>PORTFOLIO</li>
+                <li>PORTFOLIO</li>
+                <li>PORTFOLIO</li>
+                <li>PORTFOLIO</li>
+                <li>PORTFOLIO</li>
+                <li>PORTFOLIO</li>
+                <li>PORTFOLIO</li>
+                <li>PORTFOLIO</li>
+                <li>PORTFOLIO</li>
+                <li>PORTFOLIO</li>
+                <li>PORTFOLIO</li>
+                <li>PORTFOLIO</li>
+                <li>PORTFOLIO</li>
+            </ul>
+        </marquee>
+
+        <div class="gallery-wrapper">
+            <div class="gallery-track">
+                <img src="img/dmb_2_1.webp" alt="Gallery Image 1">
+                <img src="img/driver_1.webp" alt="Gallery Image 2">
+                <img src="img/henry_letham_2.webp" alt="Gallery Image 3">
+                <img src="img/henry_letham_2_from_animation.webp" alt="Gallery Image 4">
+                <img src="img/ryland_grace_2.webp" alt="Gallery Image 5">
+                <img src="img/ryland_grace_3_final.webp" alt="Gallery Image 6">
+            </div>
+        </div>
+    </section>
+
+    <section class="kontakt-szekcio" id="contact">
+        <a href="#contact"></a>
+        <div class="kontakt-tartalom">
+        
+        <div class="kontakt-logo">
+            <img src="img/radi_shira_logo.webp" alt="Shillustrates logó">
+        </div>
+
+       
+        <div class="kontakt-jobb">
+            <h2>// contact</h2>
+            <form id="kontakt-form" class="kontakt-form" action="https://api.web3forms.com/submit" method="POST">
+                <input type="hidden" name="access_key" value="d68f129d-61ef-4f11-bb95-8d2feb092d2e">
+
+                <div class="form-sor">
+                    <label for="nev">Name</label>
+                    <input type="text" id="nev" name="nev" placeholder="Name" required oninvalid="this.setCustomValidity('Please enter your name!')"
+               oninput="this.setCustomValidity('')">
+                </div>
+
+                <div class="form-sor">
+                    <label for="email">Email</label>
+                    <input type="text" id="email" name="email" placeholder="Email" pattern="[a-z0-9._%+\-]+@[a-z0-9.\-]+\.[a-z]{2,}$" required oninvalid="this.setCustomValidity('Please enter a valid email address!')"
+               oninput="this.setCustomValidity('')">
+                </div>
+
+                <div class="form-sor">
+                    <label for="tipus">Type of commission</label>
+                    <select id="tipus" name="tipus" required oninvalid="this.setCustomValidity('Please choose a type!')"
+                onchange="this.setCustomValidity('')">
+                        <option value="" disabled selected>Please choose!</option>
+                        <option value="illustration">Digital Illustration</option>
+                        <option value="graphic-design">Graphic Design</option>
+                        <option value="character">Character Art</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+
+                <div class="form-sor textarea-sor">
+                    <label for="uzenet">Anything on your mind?</label>
+                    <textarea id="uzenet" name="uzenet" rows="5" placeholder="Anything on your mind?" required oninvalid="this.setCustomValidity('Please write a message!')"
+                  oninput="this.setCustomValidity('')"></textarea>
+    </div>
+                </div>
+
+            </form>
+        </div>
+    </div>
+
+    <button type="submit" form="kontakt-form" id="kuldes-gomb" class="sarga-gomb" onclick="document.getElementById('kontakt-form').classList.add('bekuldve')"">book a commission!</button>
+</section>
+
+</body>
+</html>
