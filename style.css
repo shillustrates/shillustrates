@@ -38,14 +38,14 @@ h1 {
 .ticker, .gallery { overflow: hidden; }
 .ticker { background: #eb839c; padding: .5rem 0; }
 .gallery { background: #6a1044; padding: clamp(2rem, 6vw, 5rem) 0; }
-.track { display: flex; width: max-content; animation: scroll-left 30s linear infinite; }
-.track-group { display: flex; flex-shrink: 0; justify-content: space-around; align-items: center; min-width: 100vw; gap: 16px; padding-right: 16px; }
+.track { display: flex; }
+.track-group { display: flex; flex-shrink: 0; justify-content: space-around; align-items: center; min-width: 100%; gap: 16px; padding-right: 16px; animation: scroll-left 30s linear infinite; }
 .ticker span { font-size: clamp(22px, 4vw, 35px); color: #6a1044}
 .ticker span::before { content: "•"; margin-right: 16px; }
 .gallery img { height: clamp(180px, 30vw, 420px); border-radius: 8px; }
-.gallery:hover .track { animation-play-state: paused; }
-@keyframes scroll-left { to { transform: translateX(-50%); } }
-@media (prefers-reduced-motion: reduce) { .track { animation: none; } }
+.gallery:hover .track-group { animation-play-state: paused; }
+@keyframes scroll-left { to { transform: translateX(-100%); } }
+@media (prefers-reduced-motion: reduce) { .track-group { animation: none; } }
 
 /* Kapcsolat */
 .contact { padding: 60px 0 110px; background: radial-gradient(circle at 35% 50%, #9ab8b0, #6d8f86); }
